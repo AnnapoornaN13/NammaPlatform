@@ -1,0 +1,108 @@
+[
+  {
+    "name": "Karnataka Express",
+    "from": "Bangalore",
+    "to": "Delhi",
+    "time": "10:30 AM",
+    "platform": 2,
+    "coaches": [
+      "Engine",
+      "SL1",
+      "SL2",
+      "SL3",
+      "SL4",
+      "AC1",
+      "AC2",
+      "AC3",
+      "General",
+      "Ladies",
+      "Pantry"
+    ]
+  },
+
+  {
+    "name": "Karwar Express",
+    "from": "Mysore",
+    "to": "Karwar",
+    "time": "11:00 AM",
+    "platform": 1,
+    "coaches": [
+      "Engine",
+      "SL1",
+      "SL2",
+      "General",
+      "General",
+      "AC3",
+      "Ladies"
+    ]
+  },
+
+  {
+    "name": "Vishwamanava Express",
+    "from": "Hubli",
+    "to": "Bangalore",
+    "time": "12:15 PM",
+    "platform": 3,
+    "coaches": [
+      "Engine",
+      "SL1",
+      "SL2",
+      "SL3",
+      "General",
+      "AC2",
+      "Pantry"
+    ]
+  },
+
+  {
+    "name": "Shatabdi Express",
+    "from": "Bangalore",
+    "to": "Mysore",
+    "time": "01:00 PM",
+    "platform": 4,
+    "coaches": [
+      "Engine",
+      "C1",
+      "C2",
+      "C3",
+      "Executive",
+      "General"
+    ]
+  },
+
+  {
+    "name": "Udyan Express",
+    "from": "Bangalore",
+    "to": "Mumbai",
+    "time": "02:30 PM",
+    "platform": 5,
+    "coaches": [
+      "Engine",
+      "SL1",
+      "SL2",
+      "SL3",
+      "AC1",
+      "AC2",
+      "General",
+      "Ladies",
+      "Pantry"
+    ]
+  },
+
+  {
+    "name": "Gol Gumbaz Express",
+    "from": "Bijapur",
+    "to": "Mysore",
+    "time": "03:45 PM",
+    "platform": 2,
+    "coaches": [
+      "Engine",
+      "SL1",
+      "SL2",
+      "General",
+      "General",
+      "AC3",
+      "Ladies"
+    ]
+  }
+]
